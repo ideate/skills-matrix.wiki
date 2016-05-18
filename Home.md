@@ -1,6 +1,33 @@
-Welcome to the skills-matrix wiki!
+# Code is hosted in Github
+- https://github.com/cafedavid/skills-matrix
+- currently under my account, however, can be moved at any time
+- if you create an account, i can add you as a collaborator and you can begin contributing (just let me know your username)
+- there is an issue system built in, you can use it to keep track of tasking
+
+#Code versioning is done via Git
+- https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+- http://nvie.com/posts/a-successful-git-branching-model/
+ - Currently two main branches (master, dev)
+
+# Technologies
+- Full Stack Javascript https://www.paypal-engineering.com/2013/11/22/node-js-at-paypal/
+- Javascript ES6 - https://babeljs.io/docs/learn-es2015
+- App Platform - Node.js - https://nodejs.org/en/
+- App View - React.js https://facebook.github.io/react/
+- App View Components - Material-UI http://www.material-ui.com
+ - Based on Google Material Design Specs https://www.google.com/design/spec/material-design/introduction.html
+- App State - Redux http://redux.js.org/docs/introduction/
+- Data Tables - ag-grid https://www.ag-grid.com/
+- Database - MongoDB https://www.mongodb.com/
+- Database Schema - Mongoose http://mongoosejs.com/
+
+# Code Style
+- https://github.com/feross/standard
 
 # Setting up Cloud 9
+- https://c9.io/ free web based ide backed by a linux vm (docker)
+- offers collaborative coding (e.g., google docs for coding)
+- clone the github repo to automatically create an environment to get started
 
 ## Updating Node/NPM
 We should keep our install of nodejs up-to-date. As of May 6, 2016, the latest version is `v6.1.0`.
@@ -61,7 +88,7 @@ It will look something this after the change:
 }
 ```
 
-# Configure Cloud9 to use VIM
+## Configure Cloud9 to use VIM
 ```bash
 git config --global core.editor vim
 ```
